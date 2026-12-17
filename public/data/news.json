@@ -2584,67 +2584,6 @@
     "collectedAt": "2026-11-11T21:15:17.563Z"
   },
   {
-    "id": "4be67c63ad3cb0a64a13",
-    "title": "国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法",
-    "url": "https://news.d1cm.com/20261216195638.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "aerial_platform"
-    ],
-    "metricTags": [],
-    "summary": "国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法",
-    "publishedAt": "2026-12-16T18:51:25.865Z",
-    "collectedAt": "2026-12-16T18:50:17.717Z"
-  },
-  {
-    "id": "99545e35cca6054b8cbe",
-    "title": "探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛",
-    "url": "https://news.d1cm.com/20261216195625.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [
-      "sales"
-    ],
-    "summary": "探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛",
-    "publishedAt": "2026-12-16T18:51:25.865Z",
-    "collectedAt": "2026-12-16T07:57:45.711Z"
-  },
-  {
-    "id": "42ddac7f0265c60ec4e5",
-    "title": "向未来｜毛献伟诠释安徽合力新使命新愿景向未来｜毛献伟诠释安徽合力新使命新愿景",
-    "url": "https://news.d1cm.com/20261209195390.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data",
-      "company-600761"
-    ],
-    "companyCodes": [
-      "600761"
-    ],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "向未来｜毛献伟诠释安徽合力新使命新愿景向未来｜毛献伟诠释安徽合力新使命新愿景",
-    "publishedAt": "2026-12-16T18:51:25.865Z",
-    "collectedAt": "2026-12-09T16:22:28.267Z"
-  },
-  {
     "id": "aed6f3cae47977b3a861",
     "title": "中联重科2026三季报：400.19亿营收落地，海外业务保持扩张中联重科2026三季报：400.19亿营收落地，海外业务保持扩张",
     "url": "https://news.d1cm.com/20261031193877.shtml",
@@ -2662,7 +2601,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "中联重科2026三季报：400.19亿营收落地，海外业务保持扩张中联重科2026三季报：400.19亿营收落地，海外业务保持扩张",
-    "publishedAt": "2026-12-16T18:51:25.865Z",
+    "publishedAt": "2026-12-17T00:53:00.007Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -2685,7 +2624,45 @@
     ],
     "metricTags": [],
     "summary": "桥梁建造丰碑座座 中联重科超大型塔机“建证”超级工程传奇桥梁建造丰碑座座 中联重科超大型塔机“建证”超级工程传奇",
-    "publishedAt": "2026-12-16T18:51:25.865Z",
+    "publishedAt": "2026-12-17T00:53:00.007Z",
+    "collectedAt": "2026-12-12T23:57:25.306Z"
+  },
+  {
+    "id": "dc8c74ca0b1f38cae60a",
+    "title": "2026年11月工程机械行业主要产品销售快报二2026年11月工程机械行业主要产品销售快报二",
+    "url": "https://news.d1cm.com/20261215195620.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "sales"
+    ],
+    "summary": "2026年11月工程机械行业主要产品销售快报二2026年11月工程机械行业主要产品销售快报二",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
+    "collectedAt": "2026-12-15T16:39:42.384Z"
+  },
+  {
+    "id": "555eba50ff8c7381b5fb",
+    "title": "聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案",
+    "url": "https://news.d1cm.com/20261212195523.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -2705,7 +2682,7 @@
       "sales"
     ],
     "summary": "2026年11月工程机械行业主要产品销售快报一2026年11月工程机械行业主要产品销售快报一",
-    "publishedAt": "2026-12-16T18:51:25.864Z",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
     "collectedAt": "2026-12-07T15:00:22.259Z"
   },
   {
@@ -2725,7 +2702,7 @@
     ],
     "metricTags": [],
     "summary": "绿色出征！太重锂电叉车批量发运绿色出征！太重锂电叉车批量发运",
-    "publishedAt": "2026-12-16T18:51:25.864Z",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
     "collectedAt": "2026-12-16T18:50:17.717Z"
   },
   {
@@ -2743,141 +2720,13 @@
     "productTags": [],
     "metricTags": [],
     "summary": "290吨全电控！山推SE3000-G，矿山巨挖拼的不只是吨位290吨全电控！山推SE3000-G，矿山巨挖拼的不只是吨位",
-    "publishedAt": "2026-12-16T18:51:25.864Z",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
     "collectedAt": "2026-12-16T18:50:17.717Z"
   },
   {
-    "id": "555eba50ff8c7381b5fb",
-    "title": "聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案",
-    "url": "https://news.d1cm.com/20261212195523.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案",
-    "publishedAt": "2026-12-16T18:51:25.859Z",
-    "collectedAt": "2026-12-12T23:57:25.306Z"
-  },
-  {
-    "id": "5663923bb5bd4e0f9423",
-    "title": "不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求",
-    "url": "https://news.d1cm.com/20261202195107.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "excavator",
-      "forklift"
-    ],
-    "metricTags": [
-      "export",
-      "cost",
-      "production"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-12-02T08:45:13.759Z"
-  },
-  {
-    "id": "916e3aef9a95b0cd2403",
-    "title": "从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？",
-    "url": "https://news.d1cm.com/20261130195024.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "excavator",
-      "loader"
-    ],
-    "metricTags": [
-      "production"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-11-30T21:12:07.726Z"
-  },
-  {
-    "id": "474de629e31a4c0e4ad1",
-    "title": "三一助力宁波舟山港新增百万箱级铁路港站三一助力宁波舟山港新增百万箱级铁路港站",
-    "url": "https://news.d1cm.com/20261216195652.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "excavator",
-      "truck_crane",
-      "port_machine"
-    ],
-    "metricTags": [
-      "workingHours",
-      "cost",
-      "production"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-12-16T18:50:17.717Z"
-  },
-  {
-    "id": "282d08aeff0bd42c9a48",
-    "title": "跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外",
-    "url": "https://news.d1cm.com/20261216195645.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-12-16T18:50:17.717Z"
-  },
-  {
-    "id": "d67f4c2d1af2f22803f8",
-    "title": "中国工程机械工业协会团体标准公告(第142号)中国工程机械工业协会团体标准公告(第142号)",
-    "url": "https://news.d1cm.com/20261214195575.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "中国工程机械工业协会团体标准公告(第142号)中国工程机械工业协会团体标准公告(第142号)",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-12-14T22:16:33.155Z"
-  },
-  {
-    "id": "dc8c74ca0b1f38cae60a",
-    "title": "2026年11月工程机械行业主要产品销售快报二2026年11月工程机械行业主要产品销售快报二",
-    "url": "https://news.d1cm.com/20261215195620.shtml",
+    "id": "99545e35cca6054b8cbe",
+    "title": "探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛",
+    "url": "https://news.d1cm.com/20261216195625.shtml",
     "source": "第一工程机械网",
     "sourceType": "industry_media",
     "board": "industry",
@@ -2890,9 +2739,30 @@
     "metricTags": [
       "sales"
     ],
-    "summary": "2026年11月工程机械行业主要产品销售快报二2026年11月工程机械行业主要产品销售快报二",
-    "publishedAt": "2026-12-16T18:51:25.858Z",
-    "collectedAt": "2026-12-15T16:39:42.384Z"
+    "summary": "探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛探秘戴纳派克的低碳智慧道路解决方案 | 《市政技术》访谈戴纳派克中国销售及市场总监张靖涛",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
+    "collectedAt": "2026-12-16T07:57:45.711Z"
+  },
+  {
+    "id": "42ddac7f0265c60ec4e5",
+    "title": "向未来｜毛献伟诠释安徽合力新使命新愿景向未来｜毛献伟诠释安徽合力新使命新愿景",
+    "url": "https://news.d1cm.com/20261209195390.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data",
+      "company-600761"
+    ],
+    "companyCodes": [
+      "600761"
+    ],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "向未来｜毛献伟诠释安徽合力新使命新愿景向未来｜毛献伟诠释安徽合力新使命新愿景",
+    "publishedAt": "2026-12-17T00:53:00.006Z",
+    "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
     "id": "d1bab7061baa0891245f",
@@ -2919,7 +2789,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.857Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -2943,7 +2813,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.857Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -2970,7 +2840,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.857Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -3000,7 +2870,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.857Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
     "collectedAt": "2026-06-19T09:22:48.810Z"
   },
   {
@@ -3023,13 +2893,13 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.857Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
     "collectedAt": "2026-12-08T04:13:46.046Z"
   },
   {
-    "id": "8a8a4bd231ca430f7669",
-    "title": "协会混凝土机械分会委员会成立大会在长沙召开",
-    "url": "https://news.d1cm.com/20261216195658.shtml",
+    "id": "5663923bb5bd4e0f9423",
+    "title": "不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求",
+    "url": "https://news.d1cm.com/20261202195107.shtml",
     "source": "第一工程机械网",
     "sourceType": "industry_media",
     "board": "industry",
@@ -3037,22 +2907,46 @@
       "association-data",
       "official-data"
     ],
-    "companyCodes": [
-      "000157"
-    ],
+    "companyCodes": [],
     "productTags": [
-      "concrete_machine"
+      "excavator",
+      "forklift"
+    ],
+    "metricTags": [
+      "export",
+      "cost",
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-12-02T08:45:13.759Z"
+  },
+  {
+    "id": "916e3aef9a95b0cd2403",
+    "title": "从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？",
+    "url": "https://news.d1cm.com/20261130195024.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "excavator",
+      "loader"
     ],
     "metricTags": [
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.856Z",
-    "collectedAt": "2026-12-16T18:50:17.717Z"
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-11-30T21:12:07.726Z"
   },
   {
     "id": "9f2f738362a3b0f96746",
-    "title": "千里驰援！柳工起重机以“中国速度”托起“温暖家”",
+    "title": "千里驰援！柳工起重机以“中国速度”托起“温暖家”千里驰援！柳工起重机以“中国速度”托起“温暖家”",
     "url": "https://news.d1cm.com/20261216195653.shtml",
     "source": "第一工程机械网",
     "sourceType": "industry_media",
@@ -3075,7 +2969,108 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-16T18:51:25.856Z",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-12-16T18:50:17.717Z"
+  },
+  {
+    "id": "474de629e31a4c0e4ad1",
+    "title": "三一助力宁波舟山港新增百万箱级铁路港站三一助力宁波舟山港新增百万箱级铁路港站",
+    "url": "https://news.d1cm.com/20261216195652.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "三一助力宁波舟山港新增百万箱级铁路港站三一助力宁波舟山港新增百万箱级铁路港站",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-12-16T18:50:17.717Z"
+  },
+  {
+    "id": "282d08aeff0bd42c9a48",
+    "title": "跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外",
+    "url": "https://news.d1cm.com/20261216195645.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外跨洋远征 批量列阵｜徐工井工矿山成套化装备奔赴海外",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-12-16T18:50:17.717Z"
+  },
+  {
+    "id": "d67f4c2d1af2f22803f8",
+    "title": "中国工程机械工业协会团体标准公告(第142号)中国工程机械工业协会团体标准公告(第142号)",
+    "url": "https://news.d1cm.com/20261214195575.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "中国工程机械工业协会团体标准公告(第142号)中国工程机械工业协会团体标准公告(第142号)",
+    "publishedAt": "2026-12-17T00:53:00.005Z",
+    "collectedAt": "2026-12-14T22:16:33.155Z"
+  },
+  {
+    "id": "0a35cd84588b0dda8b6d",
+    "title": "一台 400 吨级电动矿挖，能帮矿山省多少？",
+    "url": "https://news.d1cm.com/20261217195661.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "excavator"
+    ],
+    "metricTags": [
+      "cost",
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-17T00:53:00.004Z",
+    "collectedAt": "2026-12-17T00:51:56.973Z"
+  },
+  {
+    "id": "8a8a4bd231ca430f7669",
+    "title": "协会混凝土机械分会委员会成立大会在长沙召开",
+    "url": "https://news.d1cm.com/20261216195658.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [
+      "000157"
+    ],
+    "productTags": [
+      "concrete_machine"
+    ],
+    "metricTags": [
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-17T00:53:00.004Z",
     "collectedAt": "2026-12-16T18:50:17.717Z"
   },
   {
@@ -3092,7 +3087,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会工程机械配套件分会委员会成立会议暨2026年工程机械配套件行业发展大会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-26T14:57:51.125Z"
   },
   {
@@ -3111,7 +3106,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会混凝土机械分会委员会成立会议暨2026混凝土机械行业发展大会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-18T03:36:27.035Z"
   },
   {
@@ -3130,7 +3125,7 @@
       "production"
     ],
     "summary": "关于召开“中国工程机械工业协会工程建材制品机械分会委员会成立会议暨2026工程建材制品生产与应用技术交流会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-17T03:40:36.626Z"
   },
   {
@@ -3147,7 +3142,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会装修与高空作业机械分会委员会成立会议暨行业交流会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-16T09:26:11.156Z"
   },
   {
@@ -3166,7 +3161,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会挖掘机械分会委员会成立会议暨2026年挖掘机械&工业互联网发展大会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-13T06:30:05.492Z"
   },
   {
@@ -3183,7 +3178,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会冰雪运动与应急救援装备分会委员会成立会议暨2026年工作会议”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-12T02:49:55.478Z"
   },
   {
@@ -3200,7 +3195,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“2026年工业和信息化部冰雪装备行业标准化工作组年会”的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-12T02:49:55.478Z"
   },
   {
@@ -3217,7 +3212,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开中国工程机械工业协会工程机械租赁分会委员会成立大会暨工程机械租赁行业发展大会的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-10T09:37:38.284Z"
   },
   {
@@ -3236,7 +3231,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开协会二项团体标准审查会暨《臂架式升降工作平台油改电技术规范》团体标准启动会的通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-09T07:51:09.426Z"
   },
   {
@@ -3255,7 +3250,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开“协会挖掘机械分会委员会、工业互联网及数据分会委员会成立大会暨2026年挖掘机械&工业互联网及数据行业发展大会”的预通知",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-06T06:25:03.720Z"
   },
   {
@@ -3272,7 +3267,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "2026智能建造装备与应用发展大会在石家庄召开",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-10-28T05:24:11.689Z"
   },
   {
@@ -3289,7 +3284,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "苏子孟会长受邀出席2026年临沂市高端工程装备产业“四链融合”现场推进会",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-10-15T04:23:59.292Z"
   },
   {
@@ -3308,7 +3303,7 @@
     ],
     "metricTags": [],
     "summary": "协会工业车辆分会2026年工作会议在珠海召开",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-13T06:30:05.492Z"
   },
   {
@@ -3328,7 +3323,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "苏子孟会长受邀参加2026合力供应商大会",
-    "publishedAt": "2026-12-16T18:51:19.282Z",
+    "publishedAt": "2026-12-17T00:52:55.500Z",
     "collectedAt": "2026-11-18T03:36:27.035Z"
   },
   {
@@ -3353,7 +3348,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >展会动态 >正文 重器争锋，双馆齐耀！bauma CHINA 2026工程机械盛会全面启幕 2026年11月25日20:12 11月24日，备受瞩目的bauma CHINA 202...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-11-25T12:34:40.863Z"
   },
   {
@@ -3383,7 +3378,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >行业资讯 >正文 2026年度机械工业科学技术奖工程机械行业获奖项目揭晓 2026年10月20日09:00 8月7日，按照机械工业科学技术奖励工作办公室的统一部署，工程机械专业组在...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-10-20T04:37:03.733Z"
   },
   {
@@ -3411,7 +3406,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >协会活动 >正文 2026年度工程机械租赁行业发展大会在徐州召开 2026年12月11日08:58 2026年12月3日，以“韧性生存智启未来”为主题的2026年度工程机械租赁行业...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-12-14T04:57:08.425Z"
   },
   {
@@ -3438,7 +3433,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >分会动态 >正文 协会工程机械租赁分会委员会成立大会在徐州召开 2026年12月11日08:56 2026年12月2日，中国工程机械工业协会（以下简称协会）工程机械租赁分会（以下简...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-12-14T04:57:08.425Z"
   },
   {
@@ -3465,7 +3460,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >相关新闻 >正文 关于工程机械行业企业信用等级评价 2025 年度换证和复审结果的公示 2026年01月06日10:24 相关资讯 关于公布2025 年度企业信用等级评价换证和复审...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-06-19T09:21:44.544Z"
   },
   {
@@ -3492,7 +3487,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >标准质量 >正文 中国工程机械工业协会团体标准公告(第142号) 2026年12月15日08:51 《沥青混合料搅拌设备产品部分碳足迹（使用过程）核算方法》《沥青混合料搅拌设备连续...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-12-15T16:39:42.384Z"
   },
   {
@@ -3512,8 +3507,28 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >专家观点 >正文 周卫东：携手搭建国际交流平台，助力工程机械企业拓展海内外市场 2026年07月10日09:59 2026年7月9日，第十八届中国（北京）国际工程机械、建材机械及矿...",
-    "publishedAt": "2026-12-16T18:51:19.281Z",
+    "publishedAt": "2026-12-17T00:52:55.499Z",
     "collectedAt": "2026-07-10T10:37:14.383Z"
+  },
+  {
+    "id": "4be67c63ad3cb0a64a13",
+    "title": "国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法",
+    "url": "https://news.d1cm.com/20261216195638.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "aerial_platform"
+    ],
+    "metricTags": [],
+    "summary": "国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法国际媒体KHL聚焦高空科技：中国高机转租赁的新玩法",
+    "publishedAt": "2026-12-16T18:51:25.865Z",
+    "collectedAt": "2026-12-16T18:50:17.717Z"
   },
   {
     "id": "d802ce4552b1e6ee0411",
@@ -57044,7 +57059,7 @@
       "export",
       "production"
     ],
-    "summary": "Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半美国社媒“防沉迷”升级！Meta将对青少年实行每日两小时限时措施德银调查：数字安全威胁是投资者最担忧的2027年市场风险 科技股估值暴跌次之华尔街集体看多...",
+    "summary": "美国中期选举余波未平 石油行业高管担忧能源政策转向Anthropic联手Arm推进物理AI标准 英飞凌、亚马逊等巨头纷纷入局AI圈风向变了！曾经抢着投的OpenAI，新一轮融资竟遇冷券商晨会精华：等待资金共振行情苹果再度加码“本土制造” 这次给了美光一笔85亿美元大单OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半美国社媒“防沉迷...",
     "publishedAt": "2026-07-15T04:00:00.000Z",
     "collectedAt": "2026-12-16T18:50:17.717Z"
   },
