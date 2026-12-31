@@ -1538,6 +1538,26 @@
     "collectedAt": "2026-12-22T21:23:07.921Z"
   },
   {
+    "id": "8642eb2096e69a3dae2d",
+    "title": "港股收盘 | 恒生科技全年跌36.03% 智谱累计涨超190%",
+    "url": "https://www.cls.cn/detail/2578238",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2028-12-03T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
     "id": "20e6375b4159b2ec93d5",
     "title": "拟在华建新合资公司 Stellantis全产业链深度绑定“天奇系”",
     "url": "https://www.cls.cn/detail/2484951",
@@ -3165,7 +3185,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "中联重科2026三季报：400.19亿营收落地，海外业务保持扩张中联重科2026三季报：400.19亿营收落地，海外业务保持扩张",
-    "publishedAt": "2026-12-31T00:59:59.583Z",
+    "publishedAt": "2026-12-31T07:52:50.711Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -3188,7 +3208,7 @@
     ],
     "metricTags": [],
     "summary": "桥梁建造丰碑座座 中联重科超大型塔机“建证”超级工程传奇桥梁建造丰碑座座 中联重科超大型塔机“建证”超级工程传奇",
-    "publishedAt": "2026-12-31T00:59:59.583Z",
+    "publishedAt": "2026-12-31T07:52:50.711Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -3209,7 +3229,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "精准到毫米级！中联重科起重机成功吊装国内最大抽水蓄能机组座环精准到毫米级！中联重科起重机成功吊装国内最大抽水蓄能机组座环",
-    "publishedAt": "2026-12-31T00:59:59.583Z",
+    "publishedAt": "2026-12-31T07:52:50.711Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -3230,29 +3250,8 @@
     "productTags": [],
     "metricTags": [],
     "summary": "雅鲁藏布江下游水电工程开工 中联重科高端定制护航超级工程雅鲁藏布江下游水电工程开工 中联重科高端定制护航超级工程",
-    "publishedAt": "2026-12-31T00:59:59.583Z",
+    "publishedAt": "2026-12-31T07:52:50.711Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
-  },
-  {
-    "id": "076b1bce3d384278b1d2",
-    "title": "央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲",
-    "url": "https://news.d1cm.com/20261217195694.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data",
-      "company-600031"
-    ],
-    "companyCodes": [
-      "600031"
-    ],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
-    "collectedAt": "2026-12-17T14:11:52.824Z"
   },
   {
     "id": "dc8c74ca0b1f38cae60a",
@@ -3271,7 +3270,7 @@
       "sales"
     ],
     "summary": "2026年11月工程机械行业主要产品销售快报二2026年11月工程机械行业主要产品销售快报二",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
+    "publishedAt": "2026-12-31T07:52:50.710Z",
     "collectedAt": "2026-12-15T16:39:42.384Z"
   },
   {
@@ -3289,7 +3288,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案聚焦复杂工况｜徐工传动以可靠性夯实非道路工程机械传动系统解决方案",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
+    "publishedAt": "2026-12-31T07:52:50.710Z",
     "collectedAt": "2026-12-12T23:57:25.306Z"
   },
   {
@@ -3307,7 +3306,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "勇闯240米岩溶发育区，铁建重工“坪山东二号”盾构机建功深汕铁路勇闯240米岩溶发育区，铁建重工“坪山东二号”盾构机建功深汕铁路",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
+    "publishedAt": "2026-12-31T07:52:50.710Z",
     "collectedAt": "2026-12-29T16:27:47.183Z"
   },
   {
@@ -3330,7 +3329,7 @@
       "production"
     ],
     "summary": "铸基强链 智胜新局 | 柳工郑津做客央视财经，谈装备制造业的下一程铸基强链 智胜新局 | 柳工郑津做客央视财经，谈装备制造业的下一程",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
+    "publishedAt": "2026-12-31T07:52:50.710Z",
     "collectedAt": "2026-12-23T16:28:33.545Z"
   },
   {
@@ -3351,8 +3350,33 @@
     "productTags": [],
     "metricTags": [],
     "summary": "铸基强链，智胜新局！柳工郑津做客央视财经，谈装备业的下一程铸基强链，智胜新局！柳工郑津做客央视财经，谈装备业的下一程",
-    "publishedAt": "2026-12-31T00:59:59.582Z",
+    "publishedAt": "2026-12-31T07:52:50.710Z",
     "collectedAt": "2026-12-23T02:06:21.827Z"
+  },
+  {
+    "id": "5663923bb5bd4e0f9423",
+    "title": "不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求",
+    "url": "https://news.d1cm.com/20261202195107.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "excavator",
+      "forklift"
+    ],
+    "metricTags": [
+      "export",
+      "cost",
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
+    "collectedAt": "2026-12-02T08:45:13.759Z"
   },
   {
     "id": "916e3aef9a95b0cd2403",
@@ -3366,11 +3390,36 @@
       "official-data"
     ],
     "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？从无人驾驶到自主作业，紫创智械如何打开工程机械物理AI市场？",
-    "publishedAt": "2026-12-31T00:59:59.581Z",
+    "productTags": [
+      "excavator",
+      "loader"
+    ],
+    "metricTags": [
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
     "collectedAt": "2026-11-30T21:12:07.726Z"
+  },
+  {
+    "id": "635a38aafff43e54b7c1",
+    "title": "生态环境部印发《关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知》生态环境部印发《关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知》",
+    "url": "https://news.d1cm.com/20261230196129.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "production"
+    ],
+    "summary": "生态环境部印发《关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知》生态环境部印发《关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知》",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
+    "collectedAt": "2026-12-30T19:23:39.678Z"
   },
   {
     "id": "c31215eaa7c886907f67",
@@ -3387,7 +3436,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "中国工程机械工业协会团体标准公告(第144号)中国工程机械工业协会团体标准公告(第144号)",
-    "publishedAt": "2026-12-31T00:59:59.581Z",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
     "collectedAt": "2026-12-29T16:27:47.183Z"
   },
   {
@@ -3407,61 +3456,29 @@
     ],
     "metricTags": [],
     "summary": "2026年11月升降工作平台租赁景气度指数发布2026年11月升降工作平台租赁景气度指数发布",
-    "publishedAt": "2026-12-31T00:59:59.581Z",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
     "collectedAt": "2026-12-28T16:16:03.064Z"
   },
   {
-    "id": "635a38aafff43e54b7c1",
-    "title": "生态环境部印发《关于进一步加强新生产机动车和非道路移动机械排放达标监管工作的通知》",
-    "url": "https://news.d1cm.com/20261230196129.shtml",
+    "id": "076b1bce3d384278b1d2",
+    "title": "央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲",
+    "url": "https://news.d1cm.com/20261217195694.shtml",
     "source": "第一工程机械网",
     "sourceType": "industry_media",
     "board": "industry",
     "topicIds": [
       "association-data",
-      "official-data"
+      "official-data",
+      "company-600031"
     ],
     "companyCodes": [
-      "000528",
-      "600761"
+      "600031"
     ],
-    "productTags": [
-      "loader"
-    ],
-    "metricTags": [
-      "cost",
-      "production"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
-    "collectedAt": "2026-12-30T19:23:39.678Z"
-  },
-  {
-    "id": "85d06decac345a44bb14",
-    "title": "凛冬砺剑 破冰联盟 | 山推智慧矿山一体化解决方案六大重器决战冰雪岁末",
-    "url": "https://news.d1cm.com/20261230196126.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [
-      "000528",
-      "000680"
-    ],
-    "productTags": [
-      "excavator",
-      "loader"
-    ],
-    "metricTags": [
-      "import",
-      "cost"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
-    "collectedAt": "2026-12-30T19:23:39.678Z"
+    "productTags": [],
+    "metricTags": [],
+    "summary": "央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲央视财经×三一重工：11月能源、外贸双线向好 我国基建韧性强劲",
+    "publishedAt": "2026-12-31T07:52:50.709Z",
+    "collectedAt": "2026-12-17T14:11:52.824Z"
   },
   {
     "id": "d1bab7061baa0891245f",
@@ -3488,7 +3505,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -3512,7 +3529,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -3539,7 +3556,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-09T16:22:28.267Z"
   },
   {
@@ -3569,7 +3586,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-06-19T09:22:48.810Z"
   },
   {
@@ -3594,7 +3611,7 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-24T17:11:25.680Z"
   },
   {
@@ -3618,8 +3635,36 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-18T05:01:28.115Z"
+  },
+  {
+    "id": "71e7bfd46ad3047b8b3b",
+    "title": "挖掘机遇，共跨周期 | 第一工程机械网2027新年献词挖掘机遇，共跨周期 | 第一工程机械网2027新年献词",
+    "url": "https://news.d1cm.com/20261230196121.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "excavator",
+      "loader"
+    ],
+    "metricTags": [
+      "sales",
+      "export",
+      "operatingRate",
+      "inventory",
+      "cost",
+      "production"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
   },
   {
     "id": "f4c8f97a9403a212ee3c",
@@ -3641,86 +3686,8 @@
       "production"
     ],
     "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
+    "publishedAt": "2026-12-31T07:52:50.708Z",
     "collectedAt": "2026-12-08T04:13:46.046Z"
-  },
-  {
-    "id": "5663923bb5bd4e0f9423",
-    "title": "不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求不止于动力升级：康明斯以技术、服务与本土化能力回应工程机械行业新需求",
-    "url": "https://news.d1cm.com/20261202195107.shtml",
-    "source": "第一工程机械网",
-    "sourceType": "industry_media",
-    "board": "industry",
-    "topicIds": [
-      "association-data",
-      "official-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "excavator",
-      "forklift"
-    ],
-    "metricTags": [
-      "export",
-      "cost",
-      "production"
-    ],
-    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
-    "publishedAt": "2026-12-31T00:59:59.580Z",
-    "collectedAt": "2026-12-02T08:45:13.759Z"
-  },
-  {
-    "id": "ce2950517385ddbda750",
-    "title": "协会工程机械配套件分会委员会成立会议在济宁召开",
-    "url": "http://www.cncma.org/article/23014",
-    "source": "中国工程机械工业协会",
-    "sourceType": "association",
-    "board": "industry",
-    "topicIds": [
-      "association-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "协会工程机械配套件分会委员会成立会议在济宁召开",
-    "publishedAt": "2026-12-31T00:59:53.240Z",
-    "collectedAt": "2026-12-24T02:23:27.711Z"
-  },
-  {
-    "id": "ef953d9f88c2e0bdc558",
-    "title": "2026年挖掘机械&工业互联网发展大会在昆山召开",
-    "url": "http://www.cncma.org/article/23010",
-    "source": "中国工程机械工业协会",
-    "sourceType": "association",
-    "board": "industry",
-    "topicIds": [
-      "association-data"
-    ],
-    "companyCodes": [],
-    "productTags": [
-      "excavator"
-    ],
-    "metricTags": [],
-    "summary": "2026年挖掘机械&工业互联网发展大会在昆山召开",
-    "publishedAt": "2026-12-31T00:59:53.240Z",
-    "collectedAt": "2026-12-22T07:28:28.488Z"
-  },
-  {
-    "id": "f904f91b20ece18694f7",
-    "title": "2026年度工程机械租赁行业发展大会在徐州召开",
-    "url": "http://www.cncma.org/article/22977",
-    "source": "中国工程机械工业协会",
-    "sourceType": "association",
-    "board": "industry",
-    "topicIds": [
-      "association-data"
-    ],
-    "companyCodes": [],
-    "productTags": [],
-    "metricTags": [],
-    "summary": "2026年度工程机械租赁行业发展大会在徐州召开",
-    "publishedAt": "2026-12-31T00:59:53.240Z",
-    "collectedAt": "2026-12-14T04:57:08.425Z"
   },
   {
     "id": "8352910d21478e7ab656",
@@ -3739,13 +3706,13 @@
     "productTags": [],
     "metricTags": [],
     "summary": "苏子孟会长受邀参加2026合力供应商大会",
-    "publishedAt": "2026-12-31T00:59:53.240Z",
+    "publishedAt": "2026-12-31T07:52:44.923Z",
     "collectedAt": "2026-11-18T03:36:27.035Z"
   },
   {
-    "id": "971269eca8368d60d589",
-    "title": "2026工程建材制品生产与应用技术交流会在苏州召开",
-    "url": "http://www.cncma.org/article/23024",
+    "id": "ce2950517385ddbda750",
+    "title": "协会工程机械配套件分会委员会成立会议在济宁召开",
+    "url": "http://www.cncma.org/article/23014",
     "source": "中国工程机械工业协会",
     "sourceType": "association",
     "board": "industry",
@@ -3754,40 +3721,10 @@
     ],
     "companyCodes": [],
     "productTags": [],
-    "metricTags": [
-      "production"
-    ],
-    "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >协会活动 >正文 2026工程建材制品生产与应用技术交流会在苏州召开 2026年12月26日09:07 2026年12月18日，由中国工程机械工业协会（以下简称协会）主办，工程建材...",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
-    "collectedAt": "2026-12-28T05:57:48.289Z"
-  },
-  {
-    "id": "11d189973565daf62f6f",
-    "title": "bauma CHINA 2026精彩回顾丨鹏成科技集中呈现从动力电池、三电系统到工程机械整机油改电的产品布局",
-    "url": "http://www.cncma.org/article/23007",
-    "source": "中国工程机械工业协会",
-    "sourceType": "association",
-    "board": "industry",
-    "topicIds": [
-      "association-data"
-    ],
-    "companyCodes": [
-      "000157",
-      "000528"
-    ],
-    "productTags": [
-      "excavator",
-      "forklift",
-      "aerial_platform"
-    ],
-    "metricTags": [
-      "sales",
-      "export",
-      "cost"
-    ],
-    "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >展会动态 >正文 bauma CHINA 2026精彩回顾丨鹏成科技集中呈现从动力电池、三电系统到工程机械整机油改电的产品布局 2026年12月19日10:25 bauma CHI...",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
-    "collectedAt": "2026-12-21T07:10:19.316Z"
+    "metricTags": [],
+    "summary": "协会工程机械配套件分会委员会成立会议在济宁召开",
+    "publishedAt": "2026-12-31T07:52:44.923Z",
+    "collectedAt": "2026-12-24T02:23:27.711Z"
   },
   {
     "id": "4373b02618acc87834c2",
@@ -3808,11 +3745,10 @@
       "aerial_platform"
     ],
     "metricTags": [
-      "sales",
       "export"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >相关新闻 >正文 关于工程机械行业企业信用等级评价 2025 年度换证和复审结果的公示 2026年01月06日10:24 相关资讯 关于公布2025 年度企业信用等级评价换证和复审...",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-06-19T09:21:44.544Z"
   },
   {
@@ -3835,11 +3771,10 @@
       "aerial_platform"
     ],
     "metricTags": [
-      "sales",
       "export"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >标准质量 >正文 中国工程机械工业协会团体标准公告(第144号) 2026年12月30日09:10 《工程机械智能起重吊具》标准简介请点击左下角“阅读原文” 相关资讯 工程起重机行...",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-12-30T03:25:53.127Z"
   },
   {
@@ -3859,7 +3794,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >专家观点 >正文 周卫东：携手搭建国际交流平台，助力工程机械企业拓展海内外市场 2026年07月10日09:59 2026年7月9日，第十八届中国（北京）国际工程机械、建材机械及矿...",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-07-10T10:37:14.383Z"
   },
   {
@@ -3878,7 +3813,7 @@
       "cost"
     ],
     "summary": "关于团体标准《工程机械 基础原材料和零部件碳足迹量化方法（征求意见稿）》征求意见的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-12-28T05:57:48.289Z"
   },
   {
@@ -3895,7 +3830,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会工程机械配套件分会委员会成立会议暨2026年工程机械配套件行业发展大会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-26T14:57:51.125Z"
   },
   {
@@ -3914,7 +3849,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会混凝土机械分会委员会成立会议暨2026混凝土机械行业发展大会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-18T03:36:27.035Z"
   },
   {
@@ -3933,7 +3868,7 @@
       "production"
     ],
     "summary": "关于召开“中国工程机械工业协会工程建材制品机械分会委员会成立会议暨2026工程建材制品生产与应用技术交流会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-17T03:40:36.626Z"
   },
   {
@@ -3950,7 +3885,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会装修与高空作业机械分会委员会成立会议暨行业交流会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-16T09:26:11.156Z"
   },
   {
@@ -3969,7 +3904,7 @@
     ],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会挖掘机械分会委员会成立会议暨2026年挖掘机械&工业互联网发展大会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-13T06:30:05.492Z"
   },
   {
@@ -3986,7 +3921,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“中国工程机械工业协会冰雪运动与应急救援装备分会委员会成立会议暨2026年工作会议”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-12T02:49:55.478Z"
   },
   {
@@ -4003,7 +3938,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开“2026年工业和信息化部冰雪装备行业标准化工作组年会”的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-12T02:49:55.478Z"
   },
   {
@@ -4020,7 +3955,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "关于召开中国工程机械工业协会工程机械租赁分会委员会成立大会暨工程机械租赁行业发展大会的通知",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-11-10T09:37:38.284Z"
   },
   {
@@ -4037,8 +3972,44 @@
     "productTags": [],
     "metricTags": [],
     "summary": "2026年工程机械配套件行业发展大会在济宁召开",
-    "publishedAt": "2026-12-31T00:59:53.239Z",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
     "collectedAt": "2026-12-25T02:58:32.060Z"
+  },
+  {
+    "id": "ef953d9f88c2e0bdc558",
+    "title": "2026年挖掘机械&工业互联网发展大会在昆山召开",
+    "url": "http://www.cncma.org/article/23010",
+    "source": "中国工程机械工业协会",
+    "sourceType": "association",
+    "board": "industry",
+    "topicIds": [
+      "association-data"
+    ],
+    "companyCodes": [],
+    "productTags": [
+      "excavator"
+    ],
+    "metricTags": [],
+    "summary": "2026年挖掘机械&工业互联网发展大会在昆山召开",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
+    "collectedAt": "2026-12-22T07:28:28.488Z"
+  },
+  {
+    "id": "f904f91b20ece18694f7",
+    "title": "2026年度工程机械租赁行业发展大会在徐州召开",
+    "url": "http://www.cncma.org/article/22977",
+    "source": "中国工程机械工业协会",
+    "sourceType": "association",
+    "board": "industry",
+    "topicIds": [
+      "association-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [],
+    "summary": "2026年度工程机械租赁行业发展大会在徐州召开",
+    "publishedAt": "2026-12-31T07:52:44.922Z",
+    "collectedAt": "2026-12-14T04:57:08.425Z"
   },
   {
     "id": "e0e8c1b6ecf4f5196bb3",
@@ -4062,7 +4033,7 @@
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >展会动态 >正文 重器争锋，双馆齐耀！bauma CHINA 2026工程机械盛会全面启幕 2026年11月25日20:12 11月24日，备受瞩目的bauma CHINA 202...",
-    "publishedAt": "2026-12-31T00:59:53.238Z",
+    "publishedAt": "2026-12-31T07:52:44.921Z",
     "collectedAt": "2026-11-25T12:34:40.863Z"
   },
   {
@@ -4086,14 +4057,59 @@
       "concrete_machine"
     ],
     "metricTags": [
-      "sales",
       "export",
       "cost",
       "production"
     ],
     "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >行业资讯 >正文 2026年度机械工业科学技术奖工程机械行业获奖项目揭晓 2026年10月20日09:00 8月7日，按照机械工业科学技术奖励工作办公室的统一部署，工程机械专业组在...",
-    "publishedAt": "2026-12-31T00:59:53.238Z",
+    "publishedAt": "2026-12-31T07:52:44.921Z",
     "collectedAt": "2026-10-20T04:37:03.733Z"
+  },
+  {
+    "id": "971269eca8368d60d589",
+    "title": "2026工程建材制品生产与应用技术交流会在苏州召开",
+    "url": "http://www.cncma.org/article/23024",
+    "source": "中国工程机械工业协会",
+    "sourceType": "association",
+    "board": "industry",
+    "topicIds": [
+      "association-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "production"
+    ],
+    "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >协会活动 >正文 2026工程建材制品生产与应用技术交流会在苏州召开 2026年12月26日09:07 2026年12月18日，由中国工程机械工业协会（以下简称协会）主办，工程建材...",
+    "publishedAt": "2026-12-31T07:52:44.921Z",
+    "collectedAt": "2026-12-28T05:57:48.289Z"
+  },
+  {
+    "id": "11d189973565daf62f6f",
+    "title": "bauma CHINA 2026精彩回顾丨鹏成科技集中呈现从动力电池、三电系统到工程机械整机油改电的产品布局",
+    "url": "http://www.cncma.org/article/23007",
+    "source": "中国工程机械工业协会",
+    "sourceType": "association",
+    "board": "industry",
+    "topicIds": [
+      "association-data"
+    ],
+    "companyCodes": [
+      "000157",
+      "000528"
+    ],
+    "productTags": [
+      "excavator",
+      "forklift",
+      "aerial_platform"
+    ],
+    "metricTags": [
+      "export",
+      "cost"
+    ],
+    "summary": "点击返回协会首页|欢迎来到欢迎来到中国工程机械工业协会官方网站 English 返回首页| 协会介绍| 市场动态| 行业展会 党建工作| 职业培训| 专题报道| 科技成果 首页 >展会动态 >正文 bauma CHINA 2026精彩回顾丨鹏成科技集中呈现从动力电池、三电系统到工程机械整机油改电的产品布局 2026年12月19日10:25 bauma CHI...",
+    "publishedAt": "2026-12-31T07:52:44.921Z",
+    "collectedAt": "2026-12-21T07:10:19.316Z"
   },
   {
     "id": "264d6bb70f4e1e4523d4",
@@ -4109,7 +4125,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "湖北省人民政府办公厅关于印发《湖北省深化税费协同共治优化税费征管服... [解读]",
-    "publishedAt": "2026-12-31T00:59:14.463Z",
+    "publishedAt": "2026-12-31T07:52:27.643Z",
     "collectedAt": "2026-12-30T19:23:39.678Z"
   },
   {
@@ -4126,7 +4142,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "湖北省人民政府办公厅关于印发《湖北省深化政务服务增值化改革持续优化... [解读]",
-    "publishedAt": "2026-12-31T00:59:14.463Z",
+    "publishedAt": "2026-12-31T07:52:27.643Z",
     "collectedAt": "2026-12-29T16:27:47.183Z"
   },
   {
@@ -4143,7 +4159,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "​湖北省人民政府关于印发《健康湖北建设实施方案（2026—2035年）》的通知 [解读]",
-    "publishedAt": "2026-12-31T00:59:14.463Z",
+    "publishedAt": "2026-12-31T07:52:27.643Z",
     "collectedAt": "2026-12-29T16:27:47.183Z"
   },
   {
@@ -4160,7 +4176,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "湖北省人民政府办公厅关于印发《〈湖北省历史文化名城名镇名村保护条例... [图解]",
-    "publishedAt": "2026-12-31T00:59:14.463Z",
+    "publishedAt": "2026-12-31T07:52:27.643Z",
     "collectedAt": "2026-12-24T10:04:38.917Z"
   },
   {
@@ -4177,7 +4193,7 @@
     "productTags": [],
     "metricTags": [],
     "summary": "湖北省人民政府关于宜都至来凤高速公路宜昌段设站收费有关事项的批复",
-    "publishedAt": "2026-12-31T00:59:14.463Z",
+    "publishedAt": "2026-12-31T07:52:27.643Z",
     "collectedAt": "2026-12-24T10:04:38.917Z"
   },
   {
@@ -4194,7 +4210,53 @@
     "productTags": [],
     "metricTags": [],
     "summary": "湖北省人民政府关于进一步深化用地审批权委托改革的通知",
-    "publishedAt": "2026-12-31T00:59:14.462Z",
+    "publishedAt": "2026-12-31T07:52:27.642Z",
+    "collectedAt": "2026-12-30T19:23:39.678Z"
+  },
+  {
+    "id": "ef91c33af2b3709d4046",
+    "title": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告",
+    "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261231_4007735.htm",
+    "source": "财政部政策发布",
+    "sourceType": "central_policy",
+    "board": "industry",
+    "topicIds": [
+      "central-mof"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "import"
+    ],
+    "summary": "国务院关税税则委员会关于调整对原产于加拿大的部分进口商品加征关税措施的公告 2026-12-31",
+    "publishedAt": "2026-12-31T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "85d06decac345a44bb14",
+    "title": "凛冬砺剑 破冰联盟 | 山推智慧矿山一体化解决方案六大重器决战冰雪岁末",
+    "url": "https://news.d1cm.com/20261230196126.shtml",
+    "source": "第一工程机械网",
+    "sourceType": "industry_media",
+    "board": "industry",
+    "topicIds": [
+      "association-data",
+      "official-data"
+    ],
+    "companyCodes": [
+      "000528",
+      "000680"
+    ],
+    "productTags": [
+      "excavator",
+      "loader"
+    ],
+    "metricTags": [
+      "import",
+      "cost"
+    ],
+    "summary": "D1CM 阅资讯 看视频 买新机 认证二手机 移动应用 小程序 微信公众号 视频号矩阵 触屏版 商务合作 网站地图 登录 官方二维码 关注我们，关注行业前沿资讯，掌握行业未来！ 【扫码关注】第一工程机械网公众号 与易购机“小易”共同开启 AI新时代 【扫码AI对话】易购机工程机械报价 为您解读行业前沿技术，感受工程机械无限魅力！ 【扫码关注】第一工程机械网视...",
+    "publishedAt": "2026-12-31T00:59:59.580Z",
     "collectedAt": "2026-12-30T19:23:39.678Z"
   },
   {
@@ -6451,7 +6513,7 @@
     "metricTags": [
       "production"
     ],
-    "summary": "EN 搜索 首页 机构 新闻 时政要闻 统计新闻 数据 公开 服务 互动 知识 专题 2026/12/25 15:00 | Aa 字体： 小 中 大 | 分享到： 根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下： 一、全国棉花播种面积3018.7千公顷（4528.0万亩），...",
+    "summary": "国家统计局关于2026年棉花产量的公告 国家统计局关于2026年棉花产量的公告 国家统计局关于2026年棉花产量的公告 2026-12-25",
     "publishedAt": "2026-12-25T04:00:00.000Z",
     "collectedAt": "2026-12-25T17:37:12.218Z"
   },
@@ -85155,6 +85217,307 @@
     "collectedAt": "2026-08-24T17:37:56.293Z"
   },
   {
+    "id": "c360eae47cfb3877f893",
+    "title": "美国芯片出口管制法案临近生效 产业界如何应对？",
+    "url": "https://www.cls.cn/detail/2578459",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "production"
+    ],
+    "summary": "关于我们网站声明联系方式用户反馈网站地图帮助首页电报话题盯盘VIPFM投研下载美国芯片出口管制法案临近生效 产业界如何应对？原创半导体芯片2026-12-31 15:48 星期四科创板日报记者 曾乐 陈俊清 余诗琪 李明明 黄心怡 敖瑾 戴嘉怡 郭辉责编 徐杰①产业链人士表示，管制法定化并不意味着“一刀切”断供。若法案如期落地，新增国会前置报备等机制后，审批...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "f84d5721e2eaa4b70770",
+    "title": "美国精炼铜关税正式落地 自明年1月1日起加征15%关税！",
+    "url": "https://www.cls.cn/detail/2578186",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "import",
+      "inventory",
+      "production"
+    ],
+    "summary": "关于我们网站声明联系方式用户反馈网站地图帮助首页电报话题盯盘VIPFM投研下载美国精炼铜关税正式落地 自明年1月1日起加征15%关税！原创环球市场情报2026-12-31 12:01 星期四财联社 马兰责编 徐翔①白宫公告将自明年1月1日起对美国进口精炼铜征收15%关税，而在2028年1月1日后，关税税率进一步提高至30%； ②受此政策影响，伦铜期货涨幅超过...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "2038c8c0810f3d92f61f",
+    "title": "“插上翅膀”、“装上四肢” 车企探索具身智能全链盈利新空间 |2026年终盘点",
+    "url": "https://www.cls.cn/detail/2578237",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "79b15a09165bfa427dac",
+    "title": "25年来头一遭！“全球资产定价之锚”年末料定格“5时代”",
+    "url": "https://www.cls.cn/detail/2578344",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "bbdfc6976a9ba8d4d0b1",
+    "title": "德意志银行预测明年市场两大主题：黄金和电力基础设施",
+    "url": "https://www.cls.cn/detail/2578416",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "06cf0e1a958b8db435e5",
+    "title": "科创板2026：改革深化，创新提质",
+    "url": "https://www.cls.cn/detail/2578395",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "b9dc22adac1b52979cf6",
+    "title": "12月港股涨幅榜出炉 AI与创新药授权股包揽前四",
+    "url": "https://www.cls.cn/detail/2578366",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "a4778c34b6e1f5373205",
+    "title": "还在担心存储热潮见顶？机构：就算DRAM价格腰斩，毛利率仍超80%！",
+    "url": "https://www.cls.cn/detail/2578354",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "d852258f0a0e2f322d45",
+    "title": "今年半数理财子公司“换帅”，新掌门人背景多元，母行金融市场条线仍是重点",
+    "url": "https://www.cls.cn/detail/2578346",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "334693e50f897b8736af",
+    "title": "“完美风暴”下仍看多AI！知名分析师2027年看好五大科技股、三条投资主线",
+    "url": "https://www.cls.cn/detail/2578270",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "25c6ae29802cb5d80777",
+    "title": "三年来首次？特斯拉全年汽车交付量有望反弹 欧洲市场快速复苏",
+    "url": "https://www.cls.cn/detail/2578262",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "a9d826c72063c1fff49d",
+    "title": "友邦吊顶：拟1781万元转让30套贵阳恒大未来城抵债商品房，受让方为二股东配偶",
+    "url": "https://www.cls.cn/detail/2578276",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "baaf271a3e0d14cc69a5",
+    "title": "华为Mate90系列，今起降价",
+    "url": "https://www.cls.cn/detail/2578264",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "0353787553b9c4e820bd",
+    "title": "哪些券商已打造财富管理品牌？这是一场业务与IP的挑战",
+    "url": "https://www.cls.cn/detail/2578257",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
+    "id": "63fe269896cb19a562e2",
+    "title": "展望2027，创投市场的四个悬念",
+    "url": "https://www.cls.cn/detail/2578210",
+    "source": "财联社",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "inventory"
+    ],
+    "summary": "美国芯片出口管制法案临近生效 产业界如何应对？美国精炼铜关税正式落地 自明年1月1日起加征15%关税！美特斯邦威，锁定面值退市地缘战争与加息双重夹击 黄金料创十余年来最大年跌幅！第三方支付加紧防范AI攻击，多地密集收到监管风险提示，有跨境支付机构曾遭网络攻击镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探新能源汽车成新型电力系统新支点 动力电池、补能体系持...",
+    "publishedAt": "2026-01-01T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
+  },
+  {
     "id": "c650d1409c5cedd2631e",
     "title": "出海和AI，能让工程机械撕掉“周期”标签吗？｜预见2027新动能",
     "url": "https://www.cls.cn/detail/2575556",
@@ -85938,6 +86301,26 @@
     "summary": "美伊争夺航道控制权 霍尔木兹通航量大幅下滑美国光伏巨头进军“卖算力”赛道 CEO声称用户每月能挣数百美元阿联酋港务巨头计划打造东海岸新港口 以降低对霍尔木兹依赖特朗普：美国可能负责管理霍尔木兹海峡 守护航道应“收费”胜宏科技澄清：网络流传相关言论不属实Meta持续加码AI基建 追加400亿美元投资其最大数据中心项目大众汽车掌门内部“摊牌”：还需要再裁员5万人...",
     "publishedAt": "2025-12-05T04:00:00.000Z",
     "collectedAt": "2026-07-13T18:13:24.235Z"
+  },
+  {
+    "id": "d9f1b8105a5ac7c9b76b",
+    "title": "美出口管制法案损人害己美国东部时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。 43分钟前",
+    "url": "https://www.yicai.com/news/103515471.html",
+    "source": "第一财经",
+    "sourceType": "finance_media",
+    "board": "industry",
+    "topicIds": [
+      "official-data"
+    ],
+    "companyCodes": [],
+    "productTags": [],
+    "metricTags": [
+      "export",
+      "production"
+    ],
+    "summary": "第一财经总编辑对话蔡司光学中国杨晓光：精密制造与视觉健康第一财经《两说》节目迎来全新一季，本季由战略合作伙伴新一代梅赛德斯-奔驰S级轿车联合呈现。本季节目围绕创新与品质两大核心命题展开。 6小时前 盘前点金｜研判主题机会 挖掘潜力个股每日盘前，为您抢先捕捉关键讯息（①最新券商观点；②高关注题材；③财经要闻重点；④潜力标的挖掘），助您从容开启交易日！ 01-0...",
+    "publishedAt": "2025-11-03T04:00:00.000Z",
+    "collectedAt": "2026-12-31T07:51:58.839Z"
   },
   {
     "id": "b0a94fe966539582bd2c",
